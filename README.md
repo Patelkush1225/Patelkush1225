@@ -14,3 +14,102 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+# Hi there, I'm Kush Patel 👋
+
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=0078D7&center=true&vCenter=true&width=435&lines=AI+%26+ML+Enthusiast;Python+Developer;3rd+Year+CS+Student;Always+Learning+%F0%9F%9A%80" alt="Typing SVG" />
+</p>
+
+---
+
+## 🙋‍♂️ About Me
+
+- 🎓 3rd Year Computer Science Student at **Indrashil University**
+- 🤖 Currently learning **Artificial Intelligence & Machine Learning**
+- 💻 Love building real-world projects with **Python**
+- 📊 Exploring **Data Science, Deep Learning & Neural Networks**
+- 🎯 Goal: Land a great AI/ML Internship
+- ⚡ Fun fact: I turn coffee into code and datasets into predictions!
+
+---
+
+## 🛠️ Skills & Technologies
+
+### Languages
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+
+### AI / ML Libraries
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white)
+![Seaborn](https://img.shields.io/badge/Seaborn-3776AB?style=for-the-badge&logo=python&logoColor=white)
+
+### Tools & Platforms
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
+
+---
+
+## 🚀 Featured Projects
+
+| Project | Description | Tech Stack |
+|---------|-------------|------------|
+| 🚗 [Car Price Prediction](https://github.com/Patelkush1225/CAR-PRICE-PREDICTION) | ML model to predict used car prices | Python, Scikit-learn, Pandas |
+| 🎬 [Movie Recommendation](https://github.com/Patelkush1225/MOVIE-RECOMMENDATION) | Recommends movies based on similarity | Python, NLP, Cosine Similarity |
+| 🌤️ [Weather App](https://github.com/Patelkush1225/weather-App) | Real-time weather using OpenWeather API | JavaScript, HTML, CSS |
+| 🛒 [Amazon Clone](https://github.com/Patelkush1225/Amazon-clone) | Front-end clone of Amazon | HTML, CSS |
+| 🎬 [Netflix Clone](https://github.com/Patelkush1225/Netflix-Clone) | Netflix UI clone | HTML, CSS |
+| ✂️ [Stone Paper Scissors](https://github.com/Patelkush1225/Stone-Paper-Scissors-Game) | Classic game with JS logic | JavaScript |
+
+---
+
+## 📊 GitHub Stats
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Patelkush1225&show_icons=true&theme=tokyonight&hide_border=true" width="48%" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Patelkush1225&layout=compact&theme=tokyonight&hide_border=true" width="48%" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Patelkush1225&theme=tokyonight&hide_border=true" width="60%" />
+</p>
+
+---
+
+## 🌱 Currently Learning
+
+- 🧠 Deep Learning & Neural Networks
+- 🔍 Natural Language Processing (NLP)
+- 📈 Advanced Data Science techniques
+- ☁️ Deploying ML Models (Flask / Streamlit)
+
+---
+
+## 📫 Connect With Me
+
+<p align="left">
+  <a href="mailto:your-email@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+  <a href="https://linkedin.com/in/your-linkedin">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="https://github.com/Patelkush1225">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+</p>
+
+---
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Patelkush1225&label=Profile%20views&color=0e75b6&style=flat" alt="profile views" />
+</p>
+
+<p align="center">⭐ <i>If you like my projects, consider giving them a star!</i> ⭐</p>
